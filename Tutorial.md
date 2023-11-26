@@ -44,7 +44,7 @@ The leaderboard section can be found within the **Leaderboard Configuration** se
 update-interval: 3600
 update-on-start: false  
 ```
-By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option also defaults to false which means the leaderboard will not perform an initial update on server start. 
+By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option defaults to true which means the leaderboard will perform an initial update on server start. 
 
 # Grief Prevention Integration
 
