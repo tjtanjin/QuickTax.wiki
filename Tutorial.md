@@ -53,7 +53,6 @@ If you have grief prevention installed and wish to include it as a form of prope
 tax-claims: false
 ```
 By default, `tax-claims` is set to false. You will need to set it to true in order to collect taxes by claims.
-```
 
 # Commands & Permissions
 
