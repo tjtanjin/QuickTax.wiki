@@ -5,7 +5,7 @@ Before we go into the setup, it is important to understand that there are 3 poss
 2) Collect based on rank (`collectrank`)
 3) Collect based on balance (`collectbal`)
 
-The plugin is compatible with any vault-based economy plugin and also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes. Note that support for other forms of land claim plugins is currently not supported. If you require help with scheduling tax collections, you may also refer to [Example Schedules](https://github.com/tjtanjin/QuickTax/wiki/Example-Schedules) that may aid your understanding in the configuration of the plugin.
+The plugin is compatible with any vault-based economy plugin and also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes. Note that support for other forms of land claim plugins is currently not supported.
 
 # Initial Setup
 
