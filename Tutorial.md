@@ -59,52 +59,84 @@ By default, `tax-claims` is set to false. You will need to set it to true in ord
 The plugin comes with the following permissions and their associated commands/actions:
 
 **Permission Nodes Recommended for Players:**
-- `survtop.help`
-  - Command: /st help
+- `quicktax.help`
+  - Command: /qt help
   - Description: list all commands
   
-- `survtop.stats.self`
-  - Command: /st stats
-  - Description: view your own wealth stats
+- `quicktax.pay`
+  - Command: /qt pay <amount>
+  - Description: pay tax to the server
 
-- `survtop.gui.details.self`
-  - Command: None
-  - Description: allow viewing of block/spawner/container/inventory breakdown in GUI for self
+- `quicktax.top`
+  - Command: /qt top
+  - Description: view tax payer leaderboard
 
-- `survtop.top`
-  - Command: /st top
-  - Description: view wealth leaderboard
+- `quicktax.stats`
+  - Command: /qt stats
+  - Description: view your own tax stats
 
-- `survtop.iteminfo`
-  - Command: /st iteminfo
-  - Description: view balance, block, spawner, container and inventory item values info
+- `quicktax.schedule.view.enabled`
+  - Command: /qt schedule view
+  - Description: view enabled tax collection schedules
 
 **Permission Nodes Recommended for Admins:**
-- `survtop.stats.others`
-  - Command: /st stats <name>
-  - Description: view wealth stats of others
+- `quicktax.stats.others`
+  - Command: /qt stats <name>
+  - Description: views a specific player's tax stats
 
-- `survtop.gui.details.others`
-  - Command: None
-  - Description: allow viewing of block/spawner/container/inventory breakdown in GUI for others
+- `quicktax.collectall`
+  - Command: /qt collectall
+  - Description: taxes all players
+
+- `quicktax.collectrank`
+  - Command: /qt collectrank
+  - Description: taxes players based on rank
+
+- `quicktax.collectbal`
+  - Command: /qt collectbal
+  - Description: taxes players based on balance
+
+- `quicktax.collectname`
+  - Command: /qt collectname <name> <amount>
+  - Description: taxes a specific player
+
+- `quicktax.server.stats`
+  - Command: /qt server stats
+  - Description: views the server total tax stats
+
+- `quicktax.server.withdraw.self`
+  - Command: /qt server withdraw <amount>
+  - Description: withdraws money to self from server tax balance
+
+- `quicktax.server.withdraw.others`
+  - Command: /qt server withdraw <amount> <name>
+  - Description: withdraws money to player from server tax balance
+
+- `quicktax.schedule.start`
+  - Command: /qt schedule start
+  - Description: starts tax collection schedule
+
+- `quicktax.schedule.stop`
+  - Command: /qt schedule stop
+  - Description: stops tax collection schedule
+
+- `quicktax.schedule.view.*`
+  - Command: /qt schedule view
+  - Description: views all schedules
   
-- `survtop.update`
-  - Command: /st update
+- `quicktax.update`
+  - Command: /qt update
   - Description: trigger an update for the leaderboard
 
-- `survtop.reload`
-  - Command: /st reload
-  - Description: reload the plugin (existing calculations will be terminated)
+- `quicktax.reload`
+  - Command: /qt reload
+  - Description: reload the plugin
 
-- `survtop.dump`
-  - Command: /st dump
-  - Description: dump logs for debugging
-
-- `survtop.sign.add`
+- `quicktax.sign.add`
   - Command: None
   - Description: allow adding of leaderboard signs
 
-- `survtop.sign.remove`
+- `quicktax.sign.remove`
   - Command: None
   - Description: allow removing of leaderboard signs
 
@@ -115,65 +147,32 @@ The plugin comes with the following permissions and their associated commands/ac
 </p>
 
 -   Place a wall sign and type the following:
-    -   1st line of sign:  `survivaltop`
+    -   1st line of sign:  `quicktax`
     -   2nd line of sign: `<rank>`
  
 -   Note that the  **<rank>**  above refers to the leaderboard rank that you wish to set the sign for. So for example, here is what you will type exactly for a leaderboard rank 1 sign:
-    -   1st line of sign: `survivaltop`
+    -   1st line of sign: `quicktax`
     -   2nd line of sign:  `1`
 -   The 3rd and 4th line will be automatically updated with information about the player at that particular position.
 -   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
 -   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
 
-# GUI Customisation
-
-All GUI menus found in the plugin are completely customisable. There are 2 types of GUI (1 for item info and 1 for stats) and each of them comes with a main page and several subpages. The settings for the GUI may be found inside their respective `info.yml` and `stats.yml` file contained inside the `menu` folder. Both files share a similar configuration structure and comments have been written above each setting to guide users (the approach for customising both GUI are the same). You will find the following settings for customizing the main page:
-- main-page-title
-- main-page-size
-- main-page-buttons
-- main-page-background
-
-As the `main-page-title` setting imply, this is used to set the title of the main page. Naturally, `main-page-size` decides the size of the menu. Note that sizes have to be in multiples of 9 (other values will be rounded up to the nearest multiple). Under `main-page-buttons`, settings for the buttons that appear on the main page are set. However, only block, spawner, container and inventory buttons are clickable (i.e. able to access subpages) since these come with more detailed breakdowns while others do not. Within each button, you will also find a list of fields which are `slot`, `name`, `lore`, `material` and `enchanted`. These are self-explanatory fields for setting the position and details of the items to use for the buttons. Finally, `main-page-background` is used to set the slot and material to use for the main page background.
-
-For the subpages, we have the following settings:
-- sub-page-block-title
-- sub-page-spawner-title
-- sub-page-container-title
-- sub-page-inventory-title
-- sub-page-size
-- sub-page-buttons
-- sub-page-items
-- sub-page-background
-
-The `title`, `size`, `buttons` and `background` settings above are similar to their counterpart settings for the main page. However, for the subpages, the buttons are for returning to main menu or navigating the pages. There is also a unique setting here with no counterpart on the main page, that is `sub-page-items`. Within this, you will find a list of fields which are `name`, `lore` and `slots`. These are also self-explanatory fields for setting the positions and details of the items in subpages that are set in `blocks.yml`, `spawners.yml`, `containers.yml` and `inventories.yml`.
-
-Finally, it is also possible to add your own buttons (although unclickable) for the PAPI values that you have included in your wealth calculations. Adding to GUI is slightly more complicated than adding to chat but is still relatively straightforward. Note that the instructions here applies to both item info and stats menu (in case you want to add your PAPI category to both). More specifically, to add to the stats GUI, you would open up the `stats.yml` file and under `main-page-buttons`, add a new button with the key being the name of your PAPI category. For example, to add the `tax-paid` category into your stats GUI, the new entry would look as such:
-```
-tax-paid:
-    slot: 17
-    name: "&bTax Paid Wealth"
-    lore:
-      - "&eValue: &a%value%"
-    material: GOLD_INGOT
-    enchanted: false
-```
-
-Ensure that the key used here is exactly the same as your PAPI category in order for the values to show up correctly in your GUI!
-
 # PAPI Placeholders
 
-The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
+The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {rank} represents leaderboard position and {scheduleName} represents name of schedule
 
 You may find **leaderboard placeholders** below.  
-- `%survtop_top_name_{position}%`: name of entity at specified leaderboard position, default is "None"
-- `%survtop_top_wealth_{position}%`: wealth of entity at specified leaderboard position, default is "0"
+- `%qtax_top_name_{rank}%`: name of entity at specified leaderboard position, default is "None"
+- `%qtax_top_tax_{rank}%`: tax paid by entity at specified leaderboard position, default is "0"
 
-You may find **entity stats placeholders** below. Note that if {name} is omitted e.g. `%survtop_entity_position%`, then the name of the sender is used instead (i.e. stats retrieved are those of the sender).
-- `%survtop_entity_position_{name}%`: position of entity for its given name, default is "None"  
-- `%survtop_entity_total_wealth_{name}%`: total wealth of entity as last calculated in leaderboard update, default is "0"  
-- `%survtop_entity_bal_wealth_{name}%`: balance wealth of entity as last calculated in leaderboard update, default is "0"
-- `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update, default is "0"
-- `%survtop_entity_block_wealth_{name}%`: block wealth of entity as last calculated in leaderboard update, default is "0"
-- `%survtop_entity_spawner_wealth_{name}%`: spawner wealth of entity as last calculated in leaderboard update, default is "0"
-- `%survtop_entity_container_wealth_{name}%`: container wealth of entity as last calculated in leaderboard update, default is "0"
-- `%survtop_entity_inv_wealth_{name}%`: inventory wealth of entity as last calculated in leaderboard update, default is "0"
+More placeholders are also available as shown:
+- # %qtax_server_tax_collected% - total server tax collected
+- # %qtax_server_tax_balance% - total server tax balance
+- # %qtax_player_total_paid% - player's total tax paid
+- # %qtax_player_last_paid% - player's last tax paid
+- # %qtax_schedule_type_{scheduleName}% - get the schedule type
+- # %qtax_schedule_freq_{scheduleName}% - get the schedule frequency (seconds)
+- # %qtax_schedule_next_run_{scheduleName}% - get the time for schedule's next run
+- # %qtax_schedule_timezone_{scheduleName}% - get the schedule timezone
+- # %qtax_top_name_{rank}% - get the player name at specified rank
+- # %qtax_top_tax_{rank}% - get the player total tax paid at specified rank
