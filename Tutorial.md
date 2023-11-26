@@ -17,11 +17,11 @@ General options are found at the very top of `config.yml` under the **General Co
 ```
 storage-type: None
 host: 127.0.0.1
-port: 3306  
-user: survtop  
-password: password  
-database-name: survtop  
-table-name: survtop
+port: 3306
+user: quicktax
+password: password
+database-name: quicktax
+table-name: quicktax
 lang-file: en.yml
 enable-sound: true
 play-sound: ENTITY_PLAYER_LEVELUP
