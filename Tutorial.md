@@ -166,13 +166,13 @@ You may find **leaderboard placeholders** below.
 - `%qtax_top_tax_{rank}%`: tax paid by entity at specified leaderboard position, default is "0"
 
 More placeholders are also available as shown:
-- # %qtax_server_tax_collected% - total server tax collected
-- # %qtax_server_tax_balance% - total server tax balance
-- # %qtax_player_total_paid% - player's total tax paid
-- # %qtax_player_last_paid% - player's last tax paid
-- # %qtax_schedule_type_{scheduleName}% - get the schedule type
-- # %qtax_schedule_freq_{scheduleName}% - get the schedule frequency (seconds)
-- # %qtax_schedule_next_run_{scheduleName}% - get the time for schedule's next run
-- # %qtax_schedule_timezone_{scheduleName}% - get the schedule timezone
-- # %qtax_top_name_{rank}% - get the player name at specified rank
-- # %qtax_top_tax_{rank}% - get the player total tax paid at specified rank
+- `%qtax_server_tax_collected%` - total server tax collected
+- `%qtax_server_tax_balance%` - total server tax balance
+- `%qtax_player_total_paid%` - player's total tax paid
+- `%qtax_player_last_paid%` - player's last tax paid
+- `%qtax_schedule_type_{scheduleName}%` - get the schedule type
+- `%qtax_schedule_freq_{scheduleName}%` - get the schedule frequency (seconds)
+- `%qtax_schedule_next_run_{scheduleName}%` - get the time for schedule's next run
+- `%qtax_schedule_timezone_{scheduleName}%` - get the schedule timezone
+- `%qtax_top_name_{rank}%` - get the player name at specified rank
+- `%qtax_top_tax_{rank}%` - get the player total tax paid at specified rank
