@@ -7,7 +7,7 @@ Before we go into the setup, it is important to understand that there are 5 poss
 4) Collect based on balance (`collectbal`)
 5) Collect based on activity (`collectactivity`)
 
-The plugin is compatible with any vault-based economy plugin (minimally, [Vault](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin must be installed). It also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes. Note that support for other forms of land claim plugins is currently not supported.
+The plugin is compatible with any vault-based economy plugin (minimally, [**Vault**](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin must be installed). It also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes. Note that support for other forms of land claim plugins is currently not supported.
 
 # Initial Setup
 
