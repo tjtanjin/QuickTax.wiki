@@ -1,6 +1,6 @@
 # Overview
 
-The plugin is compatible with any vault-based economy plugin (minimally, [**Vault**](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin must be installed). It also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes (support for other forms of land claim plugins is currently not supported). The plugin currently also supports 5 ways to collect taxes:
+Welcome to the plugin tutorial! This plugin is compatible with any vault-based economy plugin (minimally, [**Vault**](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin must be installed). It also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes (support for other forms of land claim plugins is currently not supported). The plugin currently also supports 5 ways to collect taxes:
 
 1) Collect from all players (`collectall`)
 2) Collect directly from a player (`collectname`)
