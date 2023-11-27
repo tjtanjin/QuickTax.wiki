@@ -8,7 +8,7 @@ Welcome to the plugin tutorial! This plugin is compatible with any vault-based e
 4) Collect based on balance (`collectbal`)
 5) Collect based on activity (`collectactivity`)
 
-If you have suggestions for more creative ways, feel free to raise them up!
+Note: For configuring `schedule.yml`, please refer to the default configuration that can be found [**here**](https://github.com/tjtanjin/QuickTax/wiki/Default-Configurations#scheduleyml) where comprehensive examples with explanations have been included.
 
 # Initial Setup
 
