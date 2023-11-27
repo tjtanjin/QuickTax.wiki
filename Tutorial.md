@@ -66,15 +66,83 @@ By default, `tax-claims` is set to false. You will need to set it to true in ord
 
 # Collecting Tax from All Players
 
-# the options here apply when the /quicktax collectall command is used
+Collecting tax from all players **applies to offline players as well**. The fields for collecting tax from all players are as shown below:
+```
 all:
-  # if true, the values used for bal-amount will be in percentage (0.1 = 10%)
   use-percentage: false
-
-  # amount of balance to tax
   bal-amount: 100
-  # the amount of tax per claimblock (0.1 = tax $0.1 for every 1 claimblock the player has)
   claims-ratio: 0.0
+```
+As you may have guessed, `bal-amount` is the tax amount to be collected from players. This is a flat amount if `use-percentage` is set to false. However, if `use-percentage` is set to true, then `bal-amount` will be interpreted as a percentage where 0.1 = 10%. The last field, `claims-ratio` is used to determine how much to tax based on claimblocks where 0.1 = $0.1 for every 1 claimblock.
+
+# Collecting Tax from Named Player
+
+There is **no configuration needed** for collecting taxes from a player directly. This is the only collection type that has no configuration as its usage is as shown in the example command below that taxes **$100** from the player **FruznFever**:
+
+`/qt collectname FruznFever 100`
+
+# Collecting Tax by Rank
+
+For collecting tax by ranks, make sure you have a permissions plugin setup and that the ranks you configure here matches the ranks defined in the permission plugin. The fields for collecting tax from players by rank are as shown below:
+```
+rank-bracket:
+  use-percentage: false
+  ranks:
+    Knight:
+      bal: 300
+      claims-ratio: 0.0
+    Apprentice:
+      bal: 200
+      claims-ratio: 0.0
+    Novice:
+      bal: 100
+      claims-ratio: 0.0
+```
+Notice that similar to [**Collecting Tax from All Players**](#collecting-tax-from-all-players), there are the `use-percentage`, `bal` and `claims-ratio` fields. These fields are used in the same way as defined in the [above section](#collecting-tax-from-all-players).
+
+The difference lies in the fact that each rank you wish to tax is defined under `ranks`, along with their own `bal` and `claims-ratio`. In the example above, the `Knight`, `Apprentice` and `Novice` ranks have been defined.
+
+# Collecting Tax by Balance
+
+A common use-case, collecting tax by balance allows you to collect more from the richer players while sparing those who are just starting out. The fields for collecting tax from players by balance are as shown below:
+```
+bal-bracket:
+  use-percentage: false
+  amount:
+    100000:
+      bal: 300
+      claims-ratio: 0.0
+    10000:
+      bal: 200
+      claims-ratio: 0.0
+    1000:
+      bal: 100
+      claims-ratio: 0.0
+```
+Notice that similar to [**Collecting Tax from All Players**](#collecting-tax-from-all-players), there are the `use-percentage`, `bal` and `claims-ratio` fields. These fields are used in the same way as defined in the [above section](#collecting-tax-from-all-players).
+
+The difference lies in the fact that there are different balance brackets defined under `amount`, along with their own `bal` and `claims-ratio`. In the example above, the `$100000`, `$10000` and `$1000` balance brackets have been defined. In the example above, players with balance >= $100000 are taxed $300, players with balance >= $10000 are taxed $200 while players with balance >= $1000 are taxed $100. This also means players with less than $1000 are not taxed.
+
+# Collecting Tax by Activity
+
+This option is for taxing players based on their last seen activity (last login). The fields for collecting tax from players by activity are as shown below:
+```
+activity-bracket:
+  use-percentage: false
+  last-seen:
+    604800:
+      bal: 300
+      claims-ratio: 0.0
+    86400:
+      bal: 200
+      claims-ratio: 0.0
+    0:
+      bal: 100
+      claims-ratio: 0.0
+```
+Notice that similar to [**Collecting Tax from All Players**](#collecting-tax-from-all-players), there are the `use-percentage`, `bal` and `claims-ratio` fields. These fields are used in the same way as defined in the [above section](#collecting-tax-from-all-players).
+
+The difference lies in the fact that there are different activity brackets defined under `last-seen`, along with their own `bal` and `claims-ratio`. In the example above, the `604800` (1 week), `86400` (1 day) and `0` (online) balance brackets have been defined. In the example above, players who last logged in over a week ago are taxed $300, players who last logged in over a day ago are taxed $200 while players who logged in less than a day ago or are online are taxed $100.
 
 # Commands & Permissions
 
