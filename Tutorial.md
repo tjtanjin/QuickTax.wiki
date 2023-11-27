@@ -187,6 +187,10 @@ The plugin comes with the following permissions and their associated commands/ac
   - Command: /qt collectbal
   - Description: taxes players based on balance
 
+- `quicktax.collectactivity`
+  - Command: /qt collectactivity
+  - Description: taxes players based on activity
+
 - `quicktax.collectname`
   - Command: /qt collectname <name> <amount>
   - Description: taxes a specific player
