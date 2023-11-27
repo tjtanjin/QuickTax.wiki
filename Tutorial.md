@@ -1,13 +1,14 @@
 # Overview
 
-Before we go into the setup, it is important to understand that there are 5 possible ways for collecting taxes.
+The plugin is compatible with any vault-based economy plugin (minimally, [**Vault**](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin must be installed). It also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes (support for other forms of land claim plugins is currently not supported). The plugin currently also supports 5 ways to collect taxes:
+
 1) Collect from all players (`collectall`)
 2) Collect directly from a player (`collectname`)
 3) Collect based on rank (`collectrank`)
 4) Collect based on balance (`collectbal`)
 5) Collect based on activity (`collectactivity`)
 
-The plugin is compatible with any vault-based economy plugin (minimally, [**Vault**](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin must be installed). It also comes with additional support for [**GriefPrevention**](https://www.spigotmc.org/resources/griefprevention.1884/) for those who are looking to include property taxes. Note that support for other forms of land claim plugins is currently not supported.
+If you have suggestions for more creative ways, feel free to raise them up!
 
 # Initial Setup
 
@@ -62,6 +63,18 @@ If you have grief prevention installed and wish to include it as a form of prope
 tax-claims: false
 ```
 By default, `tax-claims` is set to false. You will need to set it to true in order to collect taxes by claims.
+
+# Collecting Tax from All Players
+
+# the options here apply when the /quicktax collectall command is used
+all:
+  # if true, the values used for bal-amount will be in percentage (0.1 = 10%)
+  use-percentage: false
+
+  # amount of balance to tax
+  bal-amount: 100
+  # the amount of tax per claimblock (0.1 = tax $0.1 for every 1 claimblock the player has)
+  claims-ratio: 0.0
 
 # Commands & Permissions
 
