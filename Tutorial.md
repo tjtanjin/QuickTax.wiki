@@ -78,8 +78,9 @@ As you may have guessed, `bal-amount` is the tax amount to be collected from pla
 # Collecting Tax from Named Player
 
 There is **no configuration needed** for collecting taxes from a player directly. This is the only collection type that has no configuration as its usage is as shown in the example command below that taxes **$100** from the player **FruznFever**:
-
-`/qt collectname FruznFever 100`
+```
+/qt collectname FruznFever 100
+```
 
 # Collecting Tax by Rank
 
