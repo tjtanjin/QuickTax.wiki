@@ -17,24 +17,10 @@ The initial setup of the plugin is very simple. By default, there are no tax sch
 
 General options are found at the very top of `config.yml` under the **General Configurations** section and the fields are as listed below:
 ```
-storage-type: None
-host: 127.0.0.1
-port: 3306
-user: quicktax
-password: password
-database-name: quicktax
-table-name: quicktax
 lang-file: en.yml
 enable-sound: true
 play-sound: ENTITY_PLAYER_LEVELUP
 ```
-While storage is optional for collecting taxes using this plugin, it is required if you wish to track player stats as well as have a leaderboard. Note that the following three options are available for `storage-type`:
-- None
-- YAML
-- MySQL
-
-By default, `storage-type` is set to None and you can ignore this entire section. If set to MySQL, you will need some knowledge on setting up a MySQL server for storing the leaderboard data (assumed knowledge). If set to YAML, then the creation of the YAML files are automatically done for you so there is no additional work required of you.
-
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
 Finally, you may optionally play a sound to players during tax collection via the `enable-sound` field. If enabled, then the sound chosen via the `play-sound` field will be played to players during tax collections.
@@ -56,18 +42,18 @@ Storage options can be found in the Storage Configurations section and comes wit
 ```
 storage-type: None
 host: 127.0.0.1
-port: 3306  
-user: survtop  
-password: password  
-database-name: survtop  
-table-name: survtop
+port: 3306
+user: quicktax
+password: password
+database-name: quicktax
+table-name: quicktax
 ```
 Note that the following three options are available for `storage-type`:
 - None
 - YAML
 - MySQL
 
-By default, `storage-type` is set to None and you can ignore this entire section. If set to MySQL, you will need some knowledge on setting up a MySQL server for storing the leaderboard data. If set to YAML, then the creation of the YAML files are automatically done for you so there is no additional work required of you. 
+By default, `storage-type` is set to None and you can ignore this entire section. If set to MySQL, you will need some knowledge on setting up a MySQL server for storing the leaderboard data. If set to YAML, then the creation of the YAML files are automatically done for you so there is no additional work required of you. Note that while storage is optional for collecting taxes using this plugin, it is required for features such as tracking player stats as well as having a leaderboard.
 
 The remaining options of this section are only relevant if you are using MySQL and knowledge of these options are assumed if you choose to use this option.
 
