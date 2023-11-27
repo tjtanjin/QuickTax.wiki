@@ -1,5 +1,9 @@
 # Introduction
 
+<p align="center">
+  <img width=300 src="https://i.imgur.com/0YN8YoJ.png" />
+</p>
+
 **QuickTax** is a plugin that equips server owners with the means to better manage their economy. For a lot of economy-based servers, player balances tend to grow overtime, oftentimes reaching millions, billions and even trillions. In the long term, balancing the economy becomes a difficult task and this is where QuickTax comes in to help pull the brakes on this issue. By having a solid tax management plugin, you can prevent balances from reaching astronomical amounts, all while allowing new players to have better chances at catching up to the veterans!
 
 # Support
