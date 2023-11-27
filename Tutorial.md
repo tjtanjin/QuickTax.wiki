@@ -48,6 +48,29 @@ update-on-start: false
 ```
 By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option defaults to true which means the leaderboard will perform an initial update on server start. 
 
+# Storage Configurations
+
+Storage is optional for the functionality of this plugin and for the majority of the users, it is likely that this will be disabled. There is little reason to store the leaderboard unless for example, you have your own website that you wish to show the leaderboard on as well (in which case, storing it in MySQL and pulling the information from it is a viable use case).
+
+Storage options can be found in the Storage Configurations section and comes with the following fields:
+```
+storage-type: None
+host: 127.0.0.1
+port: 3306  
+user: survtop  
+password: password  
+database-name: survtop  
+table-name: survtop
+```
+Note that the following three options are available for `storage-type`:
+- None
+- YAML
+- MySQL
+
+By default, `storage-type` is set to None and you can ignore this entire section. If set to MySQL, you will need some knowledge on setting up a MySQL server for storing the leaderboard data. If set to YAML, then the creation of the YAML files are automatically done for you so there is no additional work required of you. 
+
+The remaining options of this section are only relevant if you are using MySQL and knowledge of these options are assumed if you choose to use this option.
+
 # Grief Prevention Integration
 
 If you have grief prevention installed and wish to include it as a form of property tax, then this section is for you and contains the following one field:
