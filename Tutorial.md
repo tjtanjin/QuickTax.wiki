@@ -235,6 +235,31 @@ The plugin comes with the following permissions and their associated commands/ac
   - Command: None
   - Description: allow removing of leaderboard signs
 
+**Permission Nodes For Tax Exemptions:**
+- `quicktax.exempt.*`
+  - Command: None
+  - Description: exempts a player from all forms of tax collections
+
+- `quicktax.exempt.collectname`
+  - Command: None
+  - Description: exempts a player from collection by name
+
+- `quicktax.exempt.collectall`
+  - Command: None
+  - Description: exempts a player during collection from all players
+
+- `quicktax.exempt.collectrank`
+  - Command: None
+  - Description: exempts a player from collection by rank
+
+- `quicktax.exempt.collectbal`
+  - Command: None
+  - Description: exempts a player from collection by balance
+
+- `quicktax.exempt.collectactivity`
+  - Command: None
+  - Description: exempts a player from collection by last seen activity
+
 # Leaderboard Signs Setup
 
 <p align="center">
