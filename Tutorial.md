@@ -33,6 +33,7 @@ The last 2 options `debt-mode` and `debt-commands` are only applied in cases whe
 - 0 - player will not be taxed at all (exempted)
 - 1 - player will be taxed all current balance (balance will essentially be set to 0)
 - 2 - player will be taxed the full amount (player will end up with a negative balance)
+
 Regardless of the chosen `debt-mode`, the `debt-commands` will run for any player that does not have enough money to pay taxes. This option is useful if you have other forms of penalty you wish to run via commands.
 
 # Leaderboard Configurations
@@ -67,11 +68,12 @@ The remaining options of this section are only relevant if you are using MySQL a
 
 # Grief Prevention Integration
 
-If you have grief prevention installed and wish to include it as a form of property tax, then this section is for you and contains the following one field:
+If you have grief prevention installed and wish to include it as a form of property tax, then this section is for you and contains the following fields:
 ```
 tax-claims: false
+auto-remove-claims: false
 ```
-By default, `tax-claims` is set to false. You will need to set it to true in order to collect taxes by claims.
+By default, `tax-claims` is set to false. You will need to set it to true in order to collect taxes by claims. In addition, if `auto-remove-claims` is set to true, players who do not have enough balance to pay taxes will have **all their claims removed** so use this option cautiously. Note that `auto-remove-claims` also requires `tax-claims` to be set to true to work.
 
 # Collecting Tax from All Players
 
