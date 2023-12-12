@@ -21,10 +21,19 @@ General options are found at the very top of `config.yml` under the **General Co
 lang-file: en.yml
 enable-sound: true
 play-sound: ENTITY_PLAYER_LEVELUP
+debt-mode: 0
+debt-commands:
+  - broadcast &b%player% &cdoes not have enough money to pay taxes!
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
 In addition, you may optionally play a sound to players during tax collection via the `enable-sound` field. If enabled, then the sound chosen via the `play-sound` field will be played to players during tax collections.
+
+The last 2 options `debt-mode` and `debt-commands` are only applied in cases where players do not have enough balance to pay off their taxes. There are a total of 3 debt modes:
+- 0 - player will not be taxed at all (exempted)
+- 1 - player will be taxed all current balance (balance will essentially be set to 0)
+- 2 - player will be taxed the full amount (player will end up with a negative balance)
+Regardless of the chosen `debt-mode`, the `debt-commands` will run for any player that does not have enough money to pay taxes. This option is useful if you have other forms of penalty you wish to run via commands.
 
 # Leaderboard Configurations
 
