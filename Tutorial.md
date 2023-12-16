@@ -103,6 +103,7 @@ rank-bracket:
     Knight:
       bal: 300
       claims-ratio: 0.0
+      use-percentage: false
     Apprentice:
       bal: 200
       claims-ratio: 0.0
@@ -112,7 +113,7 @@ rank-bracket:
 ```
 Notice that similar to [**Collecting Tax from All Players**](#collecting-tax-from-all-players), there are the `use-percentage`, `bal` and `claims-ratio` fields. These fields are used in the same way as defined in the [above section](#collecting-tax-from-all-players).
 
-The difference lies in the fact that each rank you wish to tax is defined under `ranks`, along with their own `bal` and `claims-ratio`. In the example above, the `Knight`, `Apprentice` and `Novice` ranks have been defined.
+The difference lies in the fact that each rank you wish to tax is defined under `ranks`, along with their own `bal` and `claims-ratio`. Notice that `use-percentage` is defined twice, **once at the top of the section** and **once within each tax bracket**. The `use-percentage` within tax brackets is **optional** and serves to override the top value if you wish to apply percentage tax to only specific brackets. In the example above, the `Knight`, `Apprentice` and `Novice` ranks have been defined.
 
 # Collecting Tax by Balance
 
