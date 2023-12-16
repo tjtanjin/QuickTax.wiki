@@ -125,6 +125,7 @@ bal-bracket:
     100000:
       bal: 300
       claims-ratio: 0.0
+      use-percentage: false
     10000:
       bal: 200
       claims-ratio: 0.0
@@ -136,6 +137,8 @@ Notice that similar to [**Collecting Tax from All Players**](#collecting-tax-fro
 
 The difference lies in the fact that there are different balance brackets defined under `amount`, along with their own `bal` and `claims-ratio`. In the example above, the `$100000`, `$10000` and `$1000` balance brackets have been defined. In the example above, players with balance >= $100000 are taxed $300, players with balance >= $10000 are taxed $200 while players with balance >= $1000 are taxed $100. This also means players with less than $1000 are not taxed.
 
+If you need clarifications on why `use-percentage` appears twice, refer to the section on [**Collecting Tax By Rank**](#collecting-tax-by-rank).
+
 # Collecting Tax by Activity
 
 This option is for taxing players based on their last seen activity (last login). The fields for collecting tax from players by activity are as shown below:
@@ -146,6 +149,7 @@ activity-bracket:
     604800:
       bal: 300
       claims-ratio: 0.0
+      use-percentage: false
     86400:
       bal: 200
       claims-ratio: 0.0
@@ -156,6 +160,8 @@ activity-bracket:
 Notice that similar to [**Collecting Tax from All Players**](#collecting-tax-from-all-players), there are the `use-percentage`, `bal` and `claims-ratio` fields. These fields are used in the same way as defined in the [above section](#collecting-tax-from-all-players).
 
 The difference lies in the fact that there are different activity brackets defined under `last-seen`, along with their own `bal` and `claims-ratio`. In the example above, the `604800` (1 week), `86400` (1 day) and `0` (online) balance brackets have been defined. In the example above, players who last logged in over a week ago are taxed $300, players who last logged in over a day ago are taxed $200 while players who logged in less than a day ago or are online are taxed $100.
+
+If you need clarifications on why `use-percentage` appears twice, refer to the section on [**Collecting Tax By Rank**](#collecting-tax-by-rank).
 
 # Commands & Permissions
 
