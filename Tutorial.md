@@ -71,9 +71,12 @@ The remaining options of this section are only relevant if you are using MySQL a
 If you have grief prevention installed and wish to include it as a form of property tax, then this section is for you and contains the following fields:
 ```
 tax-claims: false
+active-claims-only: false
 auto-remove-claims: false
 ```
-By default, `tax-claims` is set to false. You will need to set it to true in order to collect taxes by claims. In addition, if `auto-remove-claims` is set to true, players who do not have enough balance to pay taxes will have **all their claims removed** so use this option cautiously. Note that `auto-remove-claims` also requires `tax-claims` to be set to true to work.
+By default, `tax-claims` is set to false. You will need to set it to true in order to collect taxes by claims. In addition, if `active-claims-only` is set to true, then only claimblocks that are used will be factored into the calculations for tax collection.
+
+Lastly, if `auto-remove-claims` is set to true, players who do not have enough balance to pay taxes will have **all their claims removed** so use this option cautiously. Note that `auto-remove-claims` also requires `tax-claims` to be set to true to work.
 
 # Collecting Tax from All Players
 
