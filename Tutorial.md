@@ -228,6 +228,18 @@ The plugin comes with the following permissions and their associated commands/ac
   - Command: /qt server withdraw <amount> <name>
   - Description: withdraws money to player from server tax balance
 
+- `quicktax.server.admin.add`
+  - Command: /qt server admin add <amount>
+  - Description: adds money to the server tax balance
+
+- `quicktax.server.admin.take`
+  - Command: /qt server admin take <amount>
+  - Description: takes money from the server tax balance
+
+- `quicktax.server.admin.set`
+  - Command: /qt server admin set <amount>
+  - Description: Sets the server tax balance
+
 - `quicktax.schedule.start`
   - Command: /qt schedule start
   - Description: starts tax collection schedule
