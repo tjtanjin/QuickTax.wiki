@@ -166,6 +166,14 @@ The difference lies in the fact that there are different activity brackets defin
 
 If you need clarifications on why `use-percentage` appears twice, refer to the section on [**Collecting Tax By Rank**](#collecting-tax-by-rank).
 
+# Paying Taxes / Withdrawing Money
+
+Players are able to pay taxes at their **own discretion** if permission is given for the `/qt pay` command. This is useful in cases where you want to encourage players to pay taxes on their own accord as opposed to using collection schedules.
+
+On the otherhand, the `/qt server withdraw` command takes money from the server tax balance and gives it to the command sender or a specified player. Note that this feature **requires storage to be enabled** since the server tax balance needs to be valid.
+
+Finally, if you are an admin, you may also modify the server balance directly by using the `/qt server admin add`, `/qt server admin take` or `/qt server admin set` commands. These commands will modify the server tax balance **without affecting the balance of anyone**.
+
 # Commands & Permissions
 
 The plugin comes with the following permissions and their associated commands/actions:
