@@ -172,7 +172,7 @@ Players are able to pay taxes at their **own discretion** if permission is given
 
 On the otherhand, the `/qt server withdraw` command takes money from the server tax balance and gives it to the command sender or a specified player. Note that this feature **requires storage to be enabled** since the server tax balance needs to be valid.
 
-Finally, if you are an admin, you may also modify the server balance directly by using the `/qt server admin add`, `/qt server admin take` or `/qt server admin set` commands. These commands will modify the server tax balance **without affecting the balance of anyone**.
+Finally, if you are an admin, you may also modify the server balance directly by using the `/qt server admin add`, `/qt server admin take` or `/qt server admin set` commands. These commands will modify the server tax balance **without affecting the balance of anyone**. As you may have guessed, these commands also **require storage to be enabled** to access the server tax balance.
 
 # Commands & Permissions
 
