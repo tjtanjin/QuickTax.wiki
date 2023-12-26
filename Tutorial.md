@@ -259,6 +259,10 @@ The plugin comes with the following permissions and their associated commands/ac
 - `quicktax.schedule.view.*`
   - Command: /qt schedule view
   - Description: views all schedules
+
+- `quicktax.schedule.view.disabled`
+  - Command: /qt schedule view
+  - Description: view disabled tax collection schedules
   
 - `quicktax.update`
   - Command: /qt update
