@@ -328,6 +328,8 @@ As of version **1.6.0**, the plugin also supports hex color codes in messages. A
 
 Note that since `#` is now identified as a special character for hex color code, you will need to escape it with `\#` if you want to use `#` in your string without it being interpreted as a color code.
 
+Normal minecraft color codes (e.g. `'&c'`) is still supported!
+
 # PAPI Placeholders
 
 The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {rank} represents leaderboard position and {scheduleName} represents name of schedule
