@@ -322,6 +322,12 @@ The plugin comes with the following permissions and their associated commands/ac
 -   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
 -   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
 
+# Hex Color Codes
+As of version **1.6.0**, the plugin also supports hex color codes in messages. An example usage for red (#ff0000) color in the reload message is as shown below:
+- '#ff0000QuickTax has been reloaded!'
+
+Note that since `#` is now identified as a special character for hex color code, you will need to escape it with `\#` if you want to use `#` in your string without it being interpreted as a color code.
+
 # PAPI Placeholders
 
 The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {rank} represents leaderboard position and {scheduleName} represents name of schedule
