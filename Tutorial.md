@@ -328,7 +328,7 @@ As of version **1.6.0**, the plugin also supports hex color codes in messages. A
 
 Note that since `#` is now identified as a special character for hex color code, you will need to escape it with `\#` if you want to use `#` in your string without it being interpreted as a color code.
 
-Normal minecraft color codes (e.g. `'&c'`) is still supported!
+Normal minecraft color codes (e.g. `'&c'`) are still supported!
 
 # PAPI Placeholders
 
