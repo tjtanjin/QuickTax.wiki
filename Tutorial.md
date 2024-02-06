@@ -89,6 +89,8 @@ all:
 ```
 As you may have guessed, `bal-amount` is the tax amount to be collected from players. This is a flat amount if `use-percentage` is set to false. However, if `use-percentage` is set to true, then `bal-amount` will be interpreted as a percentage where 0.1 = 10%. The last field, `claims-ratio` is used to determine how much to tax based on claimblocks where 0.1 = $0.1 for every 1 claimblock.
 
+Note: Although not an encouraged use-case, it is possible as of **version 1.4.3** to set negative values for balance amount which will give money from the server tax account to the players instead. **Use this cautiously!**
+
 # Collecting Tax from Named Player
 
 There is **no configuration needed** for collecting taxes from a player directly. This is the only collection type that has no configuration as its usage is as shown in the example command below that taxes **$100** from the player **FruznFever**:
